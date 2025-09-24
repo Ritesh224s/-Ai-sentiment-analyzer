@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+joblib
+nltk
+# The following are optional (for transformer fine-tuning): 
+# transformers
+# datasets
+# torch

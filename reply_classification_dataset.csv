@@ -1,0 +1,16 @@
+reply,label
+"Yes, I would love to schedule a demo next week.",positive
+"Looking forward to the meeting, please share available slots.",positive
+"Sounds great, I’m interested in knowing more.",positive
+"Happy to connect, let’s book a call.",positive
+"Excited to see the demo, thanks for reaching out.",positive
+"Not interested at the moment, thanks.",negative
+"We already use a competitor, not looking to switch.",negative
+"This isn’t relevant to our business.",negative
+"Please remove me from your mailing list.",negative
+"I don’t think this is a good fit.",negative
+"Can you send me more details?",neutral
+"I’ll get back to you after discussing internally.",neutral
+"Maybe later, not sure right now.",neutral
+"Thanks for sharing, I’ll review and let you know.",neutral
+"I’m not the right person, but I’ll forward this to my colleague.",neutral
